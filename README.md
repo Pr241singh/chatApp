@@ -1,2 +1,2 @@
-# chatApp
-real time chat application
+# preplayconnect
+javascript based project
